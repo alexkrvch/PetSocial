@@ -1,0 +1,22 @@
+{
+  "name": "pet_social_network_react",
+  "version": "0.0.1",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild-register": "^3.6.0",
+    "html-webpack-plugin": "^5.6.8",
+    "ts-loader": "^10.0.0-beta.2",
+    "typescript": "^7.1.0-beta",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1"
+  }
+}
