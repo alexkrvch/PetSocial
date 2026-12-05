@@ -1,3 +1,6 @@
 import {someFn} from "./test";
 
-someFn(5)
+console.log(someFn(5))
+
+
+document.body.innerHTML = `<div>Test</div>`
