@@ -4,7 +4,7 @@
     "noImplicitAny": true,
     "module": "commonjs",
     "types": ["node"],
-    "jsx": "react",
+    "jsx": "react-jsx",
     "allowJs": true,
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
