@@ -5,6 +5,7 @@ import {useTheme} from "app/providers/ThemeProvider";
 import {classNames} from "shared/lib/classNames/classNames";
 import {MainPage} from "pages/MainPage";
 import {AboutPage} from "pages/AboutPage";
+import {AppRouter} from "app/providers/router";
 
 
 const App = () => {
@@ -23,12 +24,7 @@ const App = () => {
                 </NavLink>
             </nav>
 
-            <Suspense fallback={'.....'}>
-                <Routes>
-                    <Route index element={<MainPage />} />
-                    <Route path="about" element={<AboutPage />} />
-                </Routes>
-            </Suspense>
+            <AppRouter />
 
         </div>
     )
