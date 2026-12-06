@@ -1,10 +1,10 @@
 import './styles/index.scss'
 import {NavLink, Route, Routes} from "react-router-dom";
-import {MainPageLazy} from "./pages/MainPage/MainPage.lazy";
-import {AboutPageLazy} from "./pages/AboutPage/AboutPage.lazy";
 import {Suspense} from "react";
-import {useTheme} from "./theme/useTheme";
-import {classNames} from "./helpers/classNames/classNames";
+import {useTheme} from "app/providers/ThemeProvider";
+import {classNames} from "shared/lib/classNames/classNames";
+import {MainPage} from "pages/MainPage";
+import {AboutPage} from "pages/AboutPage";
 
 
 const App = () => {
@@ -25,8 +25,8 @@ const App = () => {
 
             <Suspense fallback={'.....'}>
                 <Routes>
-                    <Route index element={<MainPageLazy />} />
-                    <Route path="about" element={<AboutPageLazy />} />
+                    <Route index element={<MainPage />} />
+                    <Route path="about" element={<AboutPage />} />
                 </Routes>
             </Suspense>
 

@@ -6,6 +6,10 @@
     "moduleResolution": "node",
     "types": ["node"],
     "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "*": ["./src/*"]
+    },
     "allowJs": true,
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
