@@ -14,6 +14,7 @@ export function buildWebpackConfig(options: BuildOptions): webpack.Configuration
         entry: paths.entry,
         output: {
             filename: '[name].[contenthash].js',
+            chunkFilename: '[name].[contenthash].chunk.js',
             path: paths.build,
             clean: true
         },
