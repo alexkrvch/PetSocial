@@ -1,0 +1,17 @@
+
+.primary {
+    color: var(--primary-color);
+}
+
+.secondary {
+    color: var(--inverted-primary-color);
+}
+
+.border {
+    border: 1px solid var(--primary-color);
+    padding: 5px;
+}
+
+.active {
+    color: var(--inverted-primary-color);
+}
