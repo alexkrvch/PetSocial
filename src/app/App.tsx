@@ -6,6 +6,7 @@ import {classNames} from "shared/lib/classNames/classNames";
 import {MainPage} from "pages/MainPage";
 import {AboutPage} from "pages/AboutPage";
 import {AppRouter} from "app/providers/router";
+import {Navbar} from "widgets/Navbar";
 
 
 const App = () => {
@@ -15,15 +16,7 @@ const App = () => {
         <div className={classNames('app', {}, [theme])}>
             <button onClick={toggleTheme}>Change Theme</button>
 
-            <nav>
-                <NavLink to={'/'} end>
-                    Home
-                </NavLink>
-                <NavLink to={'about'}>
-                    About
-                </NavLink>
-            </nav>
-
+            <Navbar />
             <AppRouter />
 
         </div>
