@@ -2,7 +2,8 @@
   "compilerOptions": {
     "target": "es2016",
     "noImplicitAny": true,
-    "module": "commonjs",
+    "module": "ESNext",
+    "moduleResolution": "node",
     "types": ["node"],
     "jsx": "react-jsx",
     "allowJs": true,
@@ -11,5 +12,10 @@
     "strict": true,
     "skipLibCheck": true,
     "allowSyntheticDefaultImports": true
+  },
+  "ts-node": {
+    "compilerOptions": {
+      "module": "CommonJS"
+    }
   }
 }
