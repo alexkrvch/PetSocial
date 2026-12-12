@@ -1,0 +1,26 @@
+.langSwitcher {
+    padding: 10px;
+    margin-left: 10px;
+
+    span {
+        outline: none;
+        display: block;
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: 100% 100%;
+        width: 31px;
+        height: 23px;
+    }
+
+    &.en span {
+        background-image: url('../../../assets/icons/flags/us.svg');
+    }
+
+    &.de span {
+        background-image: url('../../../assets/icons/flags/de.svg');
+    }
+
+    &.ru span {
+        background-image: url('../../../assets/icons/flags/ru.svg');
+    }
+}
