@@ -15,3 +15,14 @@
     border: 1px solid var(--primary-color);
     padding: 5px;
 }
+
+.switchers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lang {
+    padding: 10px;
+    margin-left: 30px;
+}
