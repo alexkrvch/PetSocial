@@ -2,6 +2,7 @@ import {classNames} from "shared/lib/classNames/classNames";
 import cls from "./Navbar.module.scss"
 import React from "react";
 import {AppLink} from "shared/ui/AppLink/AppLink";
+import {ThemeSwitcher} from "shared/ui/ThemeSwitcher";
 
 interface NavbarProps {
     className?: string;
@@ -9,13 +10,17 @@ interface NavbarProps {
 
 export const Navbar = ({className}: NavbarProps) => {
     return (
-        <nav className={classNames(cls.navbar, {}, [className])}>
-            <AppLink to={'/'} className={cls.firstLink}>
-                Home
-            </AppLink>
-            <AppLink to={'/about'}>
-                About
-            </AppLink>
-        </nav>
+        <div>
+            <nav className={classNames(cls.navbar, {}, [className])}>
+                <AppLink to={'/'} className={cls.firstLink}>
+                    Home
+                </AppLink>
+                <AppLink to={'/about'}>
+                    About
+                </AppLink>
+            </nav>
+            <ThemeSwitcher className={cls.themeSwitcher} />
+        </div>
+
     );
 };
