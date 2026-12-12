@@ -6,18 +6,20 @@ import {routeConfig} from "shared/config/routeConfig/routeConfig";
 
 const AppRouter = () => {
     return (
-        <Suspense fallback={'.....'}>
-            <Routes>
-                {Object.values(routeConfig).map(({element, path, index}) => (
-                    <Route
-                        key={path}
-                        element={element}
-                        path={path}
-                        index={index}
-                    />
-                ))}
-            </Routes>
-        </Suspense>
+        <div className="page-wrapper">
+            <Suspense fallback={'.....'}>
+                <Routes>
+                    {Object.values(routeConfig).map(({element, path, index}) => (
+                        <Route
+                            key={path}
+                            element={element}
+                            path={path}
+                            index={index}
+                        />
+                    ))}
+                </Routes>
+            </Suspense>
+        </div>
     );
 };
 

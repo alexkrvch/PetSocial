@@ -10,8 +10,8 @@ interface NavbarProps {
 
 export const Navbar = ({className}: NavbarProps) => {
     return (
-        <div>
-            <nav className={classNames(cls.navbar, {}, [className])}>
+        <div className={classNames(cls.navbar, {}, [className])}>
+            <nav>
                 <AppLink to={'/'} className={cls.firstLink}>
                     Home
                 </AppLink>
